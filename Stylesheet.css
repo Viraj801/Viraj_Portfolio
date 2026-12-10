@@ -421,3 +421,11 @@ a:focus-visible, button:focus-visible {
     html { scroll-behavior: auto; }
     .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Keep floating cards inside the viewport on medium screens */
+@media (min-width: 961px) and (max-width: 1280px) {
+    .fc-1 { left: -10%; }
+    .fc-2 { right: -6%; }
+    .fc-3 { left: 0; }
+    .photo-ring { width: min(340px, 34vw); }
+}
